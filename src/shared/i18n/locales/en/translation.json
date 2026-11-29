@@ -83,8 +83,8 @@
     "fileRequirements": "Excel file · max 20 MB"
   },
   "sidebar": {
-    "rightsReserved": "All rights reserved to",
-    "brand": "Meem Market",
+    "rightsReserved": "All rights reserved.",
+    "brand": "World Centers",
     "overview": "Overview",
     "dashboard": "Dashboard",
     "commerce": "Commerce",
@@ -183,7 +183,7 @@
     "viewInvoice": "View Invoice",
     "noInvoice": "No invoice",
     "createdAt": "Created",
-    "currency": "EGP",
+    "currency": "SAR",
     "myOrders": {
       "title": "My Orders",
       "subtitle": "Track and review your orders.",
@@ -464,7 +464,6 @@
   "auth": {
     "welcomeBack": "Welcome back",
     "signInSubtitle": "Sign in to your admin account",
-    "loginQuote": "Kuwait Branch",
     "emailOrPhone": "Email or Phone Number",
     "password": "Password",
     "signIn": "Sign in",
@@ -1450,6 +1449,7 @@
     "value": "Value",
     "discountType": "Discount Type",
     "period": "Period",
+    "currency": "SAR",
     "allTypes": "All Types",
     "allDiscountTypes": "All Discount Types",
     "created": "Promotion created successfully",
@@ -2292,7 +2292,7 @@
     "freeShippingOver": "Free over",
     "enabled": "Enabled",
     "disabled": "Disabled",
-    "currency": "EGP",
+    "currency": "SAR",
     "countryCreated": "Country created successfully",
     "countryUpdated": "Country updated successfully",
     "countryDeleted": "Country deleted successfully",

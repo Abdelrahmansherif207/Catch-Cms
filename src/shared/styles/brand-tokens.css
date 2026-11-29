@@ -5,20 +5,29 @@
  */
 
 :root {
-  /* Primary — Brand Blue */
-  --brand-primary: #124e91;
-  --brand-primary-dark: #0b3a6b;
+  /* Brand Palette — World Centers */
+  --brand-green: #12432B;
+  --brand-green-rgb: 18 67 43;
+  --brand-gold: #A0814A;
+  --brand-gold-rgb: 160 129 74;
+  --brand-white: #FFFFFF;
+  --brand-white-rgb: 255 255 255;
 
-  /* Secondary — Brand Red */
-  --brand-secondary: #da2128;
-  --brand-secondary-dark: #b01a20;
+  /* Primary — World Centers Green */
+  --brand-primary: var(--brand-green);
+  --brand-primary-dark: #0b2e1d;
 
-  /* Accent — Brand Deep Red */
-  --brand-accent: #d20025;
+  /* Secondary — World Centers Gold */
+  --brand-secondary: var(--brand-gold);
+  --brand-secondary-dark: #7c6235;
+
+  /* Accent — Soft Gold surfaces, glows, and hover states */
+  --brand-accent: #e9dfcb;
+  --brand-accent-strong: #c6ad7f;
 
   /* Semantic Brand Colors */
-  --brand-success: #237f52;
-  --brand-discount: #bc1e20;
+  --brand-success: #2d7a4d;
+  --brand-discount: var(--brand-secondary-dark);
 
   /* Danger — true red for destructive/error semantics */
   --brand-danger: #dc2626;
@@ -41,16 +50,17 @@
 
   /* Backgrounds */
   --brand-background: #ffffff;
-  --brand-surface: #f5f5f5;
+  --brand-surface: #f7f6f1;
+  --brand-surface-muted: #ede8dc;
 
-  /* Page Canvas — tinted backdrop so white cards lift off the page */
-  --brand-canvas: #f4f6f8;
+  /* Page Canvas — warm tinted backdrop so white cards lift off the page */
+  --brand-canvas: #f2f0e9;
 
   /* Text */
-  --brand-text-primary: #222222;
-  --brand-text-secondary: #666666;
+  --brand-text-primary: #14231b;
+  --brand-text-secondary: #667069;
 
   /* Borders */
-  --brand-border: #e5e5e5;
-  --brand-border-subtle: #dce4ed;
+  --brand-border: #e3dfd3;
+  --brand-border-subtle: #d8d1c0;
 }

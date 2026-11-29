@@ -118,7 +118,7 @@ export function PromotionsTable({
                   <span className="text-sm font-medium">
                     {promotion.discount_type === 'percentage'
                       ? `${promotion.discount}%`
-                      : `${promotion.discount} EGP`}
+                      : `${promotion.discount} ${t('promotions.currency')}`}
                   </span>
                 </TableCell>
                 <TableCell>
@@ -211,7 +211,7 @@ function PromotionCard({ promotion, onEdit, onDelete }: { promotion: Promotion; 
         <span className="font-medium">
           {promotion.discount_type === 'percentage'
             ? `${promotion.discount}%`
-            : `${promotion.discount} EGP`}
+            : `${promotion.discount} ${t('promotions.currency')}`}
         </span>
       </div>
       <div className="flex items-center justify-between text-xs text-muted-foreground">

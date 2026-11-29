@@ -83,8 +83,8 @@
     "fileRequirements": "ملف إكسل · الحد الأقصى 20 م.ب."
   },
   "sidebar": {
-    "rightsReserved": "جميع الحقوق محفوظة لـ",
-    "brand": "ميم ماركت",
+    "rightsReserved": "جميع الحقوق محفوظة.",
+    "brand": "عالم المراكز",
     "overview": "نظرة عامة",
     "dashboard": "لوحة التحكم",
     "commerce": "التجارة",
@@ -183,7 +183,7 @@
     "viewInvoice": "عرض الفاتورة",
     "noInvoice": "لا توجد فاتورة",
     "createdAt": "تاريخ الإنشاء",
-    "currency": "جنيه مصري",
+    "currency": "ريال سعودي",
     "myOrders": {
       "title": "طلباتي",
       "subtitle": "تتبع ومراجعة طلباتك.",
@@ -414,7 +414,6 @@
   "auth": {
     "welcomeBack": "مرحباً بعودتك",
     "signInSubtitle": "تسجيل الدخول إلى حساب المشرف",
-    "loginQuote": "فرع الكويت",
     "emailOrPhone": "البريد الإلكتروني أو رقم الهاتف",
     "password": "كلمة المرور",
     "signIn": "تسجيل الدخول",
@@ -1317,6 +1316,7 @@
     "value": "القيمة",
     "discountType": "نوع الخصم",
     "period": "الفترة",
+    "currency": "ر.س",
     "created": "تم إنشاء العرض بنجاح",
     "updated": "تم تحديث العرض بنجاح",
     "deleted": "تم حذف العرض بنجاح",
@@ -2292,7 +2292,7 @@
     "freeShippingOver": "الشحن المجاني فوق",
     "enabled": "مفعل",
     "disabled": "معطل",
-    "currency": "جنيه مصري",
+    "currency": "ريال سعودي",
     "countryCreated": "تم إنشاء الدولة بنجاح",
     "countryUpdated": "تم تحديث الدولة بنجاح",
     "countryDeleted": "تم حذف الدولة بنجاح",

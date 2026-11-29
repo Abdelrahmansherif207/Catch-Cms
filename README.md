@@ -1,6 +1,6 @@
-# Meem Market CMS
+# World Centers CMS
 
-Admin dashboard for managing the [Meem Market](https://meem.market) e-commerce platform. Handles products, orders, promotions, coupons, categories, brands, content, users, roles, and settings for the Meem Market retail chain ([meem-market.com](https://meem-market.com)).
+Admin dashboard for managing the [World Centers](https://alamalmarakiz.com) e-commerce platform. Handles products, orders, promotions, coupons, categories, brands, content, users, roles, and settings for the World Centers retail group (عالم المراكز).
 
 ## Features
 
@@ -56,7 +56,7 @@ Admin dashboard for managing the [Meem Market](https://meem.market) e-commerce p
 ```bash
 # Clone the repository
 git clone <repo-url>
-cd ecommerce-cms
+cd world-centers-cms
 
 # Install dependencies
 pnpm install
@@ -122,4 +122,4 @@ src/
 
 ## License
 
-All Rights Reserved — Meem Market (ميم المتميزة للتجارة)
+All Rights Reserved — World Centers (عالم المراكز)

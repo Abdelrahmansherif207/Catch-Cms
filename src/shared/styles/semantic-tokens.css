@@ -17,33 +17,33 @@
   --popover: var(--brand-background);
   --popover-foreground: var(--brand-text-primary);
 
-  /* Primary */
+  /* Primary — World Centers green */
   --primary: var(--brand-primary);
-  --primary-foreground: #ffffff;
+  --primary-foreground: var(--brand-white);
 
-  /* Secondary */
+  /* Secondary — World Centers gold */
   --secondary: var(--brand-secondary);
-  --secondary-foreground: #ffffff;
+  --secondary-foreground: var(--brand-text-primary);
 
   /* Muted */
   --muted: var(--brand-surface);
   --muted-foreground: var(--brand-text-secondary);
 
-  /* Accent */
+  /* Accent — soft gold tint */
   --accent: var(--brand-accent);
-  --accent-foreground: var(--brand-text-primary);
+  --accent-foreground: var(--brand-primary);
 
-  /* Destructive — true red (was: near-black secondary, error semantics were lost) */
+  /* Destructive — true red (error semantics) */
   --destructive: var(--brand-danger);
-  --destructive-foreground: #ffffff;
+  --destructive-foreground: var(--brand-white);
 
   /* Warning */
   --warning: var(--brand-warning);
-  --warning-foreground: #ffffff;
+  --warning-foreground: var(--brand-white);
 
   /* Info */
   --info: var(--brand-info);
-  --info-foreground: #ffffff;
+  --info-foreground: var(--brand-white);
 
   /* Soft fills for status badges / pills */
   --success-soft: var(--brand-success-soft);
@@ -51,7 +51,7 @@
   --warning-soft: var(--brand-warning-soft);
   --info-soft: var(--brand-info-soft);
 
-  /* Canvas — tinted page backdrop; cards stay pure white */
+  /* Canvas — warm tinted page backdrop; cards stay pure white */
   --canvas: var(--brand-canvas);
 
   /* Border & Input */
@@ -59,16 +59,16 @@
   --input: var(--brand-border);
 
   /* Elevation — layered soft shadows (light theme) */
-  --shadow-card: 0 1px 2px rgb(34 34 34 / 0.05), 0 4px 16px -6px rgb(34 34 34 / 0.08);
-  --shadow-pop: 0 6px 12px -2px rgb(34 34 34 / 0.08), 0 20px 44px -12px rgb(34 34 34 / 0.22);
-  --shadow-lift: 0 2px 6px -1px rgb(34 34 34 / 0.06), 0 14px 30px -10px rgb(34 34 34 / 0.18);
+  --shadow-card: 0 1px 2px rgb(var(--brand-green-rgb) / 0.05), 0 4px 16px -6px rgb(var(--brand-green-rgb) / 0.08);
+  --shadow-pop: 0 6px 12px -2px rgb(var(--brand-green-rgb) / 0.08), 0 20px 44px -12px rgb(var(--brand-green-rgb) / 0.22);
+  --shadow-lift: 0 2px 6px -1px rgb(var(--brand-green-rgb) / 0.06), 0 14px 30px -10px rgb(var(--brand-green-rgb) / 0.18);
 
   /* Ring */
   --ring: var(--brand-primary);
 
   /* Success */
   --success: var(--brand-success);
-  --success-foreground: #ffffff;
+  --success-foreground: var(--brand-white);
 
   /* Discount */
   --discount: var(--brand-discount);
@@ -76,7 +76,7 @@
   /* Charts */
   --chart-1: var(--brand-primary);
   --chart-2: var(--brand-secondary);
-  --chart-3: var(--brand-accent);
+  --chart-3: var(--brand-accent-strong);
   --chart-4: var(--brand-success);
   --chart-5: var(--brand-primary-dark);
 
@@ -87,62 +87,62 @@
   --sidebar: var(--brand-surface);
   --sidebar-foreground: var(--brand-text-primary);
   --sidebar-primary: var(--brand-primary);
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: var(--brand-border-subtle);
+  --sidebar-primary-foreground: var(--brand-white);
+  --sidebar-accent: var(--brand-surface-muted);
   --sidebar-accent-foreground: var(--brand-text-primary);
   --sidebar-border: var(--brand-border);
   --sidebar-ring: var(--brand-primary);
 }
 
 .dark {
-  /* Base */
-  --background: #111318;
-  --foreground: #f0f0f0;
+  /* Base — deep green-black */
+  --background: #0c1410;
+  --foreground: #f2f0e9;
 
   /* Card */
-  --card: #1a1c23;
-  --card-foreground: #f0f0f0;
+  --card: #132019;
+  --card-foreground: #f2f0e9;
 
   /* Popover */
-  --popover: #1a1c23;
-  --popover-foreground: #f0f0f0;
+  --popover: #132019;
+  --popover-foreground: #f2f0e9;
 
-  /* Primary — Lighter blue for contrast on dark */
-  --primary: #4a85c4;
-  --primary-foreground: #001a33;
+  /* Primary — lighter green for contrast on dark */
+  --primary: #4f9e73;
+  --primary-foreground: #06130c;
 
-  /* Secondary — Lighter red */
-  --secondary: #ff6b6b;
-  --secondary-foreground: #ffffff;
+  /* Secondary — light gold */
+  --secondary: #c6ad7f;
+  --secondary-foreground: #1a1408;
 
   /* Muted */
-  --muted: #232530;
-  --muted-foreground: #999999;
+  --muted: #1b2a22;
+  --muted-foreground: #a3ada6;
 
-  /* Accent — Lighter deep red */
-  --accent: #ff4757;
-  --accent-foreground: #f0f0f0;
+  /* Accent — dark green-gold surface */
+  --accent: #2a3b31;
+  --accent-foreground: #e9dfcb;
 
   /* Destructive */
-  --destructive: #ff6b6b;
-  --destructive-foreground: #ffffff;
+  --destructive: #f07373;
+  --destructive-foreground: #1a0a0a;
 
   /* Warning */
-  --warning: #e8a13c;
-  --warning-foreground: #1c1a1a;
+  --warning: #e8b35c;
+  --warning-foreground: #1a1408;
 
   /* Info */
-  --info: #6b9bff;
-  --info-foreground: #1c1a1a;
+  --info: #7fa9ff;
+  --info-foreground: #0a1020;
 
   /* Soft fills for status badges / pills */
-  --success-soft: #1d3a2a;
+  --success-soft: #1b3a2a;
   --destructive-soft: #402024;
   --warning-soft: #3d2f1a;
   --info-soft: #1e2c4d;
 
   /* Canvas */
-  --canvas: #14161c;
+  --canvas: #0a110d;
 
   /* Elevation (dark theme) */
   --shadow-card: 0 1px 2px rgb(0 0 0 / 0.45), 0 8px 20px -8px rgb(0 0 0 / 0.5);
@@ -150,33 +150,33 @@
   --shadow-lift: 0 4px 10px -2px rgb(0 0 0 / 0.5), 0 18px 36px -12px rgb(0 0 0 / 0.6);
 
   /* Border & Input */
-  --border: #2a2d38;
-  --input: #2a2d38;
+  --border: #2a3b31;
+  --input: #2a3b31;
 
   /* Ring */
-  --ring: #4a85c4;
+  --ring: #4f9e73;
 
   /* Success */
-  --success: #3DB87A;
-  --success-foreground: #ffffff;
+  --success: #3db87a;
+  --success-foreground: #06130c;
 
   /* Discount */
-  --discount: #ff6b6b;
+  --discount: #c6ad7f;
 
   /* Charts */
-  --chart-1: #4a85c4;
-  --chart-2: #ff6b6b;
-  --chart-3: #ff4757;
-  --chart-4: #3DB87A;
-  --chart-5: #7ab8e8;
+  --chart-1: #4f9e73;
+  --chart-2: #c6ad7f;
+  --chart-3: #e9dfcb;
+  --chart-4: #3db87a;
+  --chart-5: #7cc79b;
 
   /* Sidebar */
-  --sidebar: #0d0f14;
-  --sidebar-foreground: #f0f0f0;
-  --sidebar-primary: #4a85c4;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #232530;
-  --sidebar-accent-foreground: #f0f0f0;
-  --sidebar-border: #2a2d38;
-  --sidebar-ring: #4a85c4;
+  --sidebar: #0a110d;
+  --sidebar-foreground: #f2f0e9;
+  --sidebar-primary: #4f9e73;
+  --sidebar-primary-foreground: #06130c;
+  --sidebar-accent: #1b2a22;
+  --sidebar-accent-foreground: #f2f0e9;
+  --sidebar-border: #2a3b31;
+  --sidebar-ring: #4f9e73;
 }

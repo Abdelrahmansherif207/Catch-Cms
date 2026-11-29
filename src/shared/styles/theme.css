@@ -62,9 +62,13 @@
   --color-sidebar-ring: var(--sidebar-ring);
 
   /* Brand Direct Access (for edge cases) */
+  --color-brand-green: var(--brand-green);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-white: var(--brand-white);
   --color-brand-primary: var(--brand-primary);
   --color-brand-secondary: var(--brand-secondary);
   --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-strong: var(--brand-accent-strong);
 
   /* Elevation → Tailwind (shadow-card, shadow-pop, shadow-lift) */
   --shadow-card: var(--shadow-card);

@@ -29,8 +29,18 @@ export function Header() {
   return (
     <header className="fixed top-0 z-20 flex h-16 w-full items-center gap-3 border-b border-border/60 bg-background/85 px-4 backdrop-blur-md sm:px-5">
       <div className="flex min-w-fit items-center gap-2 me-2">
-        <Link to="/" aria-label={t('sidebar.brand')}>
-          <img src="/meem-logo.svg" alt={t('sidebar.brand')} className="h-8 w-auto shrink-0 rounded-lg object-contain md:h-10" />
+        <Link to="/" aria-label={t('sidebar.brand')} className="flex items-center">
+          <img
+            src="/world-centers-logo.png"
+            alt={t('sidebar.brand')}
+            className="hidden h-8 w-auto shrink-0 object-contain sm:block md:h-9 dark:rounded-md dark:bg-white dark:px-1.5 dark:py-1"
+          />
+          <img
+            src="/world-centers-icon.png"
+            alt=""
+            aria-hidden="true"
+            className="size-8 shrink-0 rounded-md object-contain sm:hidden"
+          />
         </Link>
       </div>
 

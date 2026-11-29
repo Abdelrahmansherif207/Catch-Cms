@@ -216,7 +216,7 @@ export function CurrencyFormDialog({
               <div className="grid gap-3 sm:grid-cols-3">
                 <Field label={t('currencyForm.code')} required error={errors.code?.message || serverErrors.code?.[0]}>
                   <Input
-                    placeholder="USD"
+                    placeholder="SAR"
                     maxLength={3}
                     className="uppercase font-mono tracking-widest"
                     {...register('code', {

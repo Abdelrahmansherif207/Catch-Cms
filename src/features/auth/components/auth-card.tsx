@@ -4,7 +4,6 @@ import { useTranslation } from 'react-i18next';
 interface AuthCardProps {
   title?: string;
   subtitle?: string;
-  quote?: string;
   children: ReactNode;
   footer?: ReactNode;
 }
@@ -13,7 +12,7 @@ interface AuthCardProps {
  * Shared auth shell: brand canvas with a soft radial glow,
  * elevated card, logo tile, and centered heading block.
  */
-export function AuthCard({ title, subtitle, quote, children, footer }: AuthCardProps) {
+export function AuthCard({ title, subtitle, children, footer }: AuthCardProps) {
   const { t } = useTranslation();
   return (
     <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-canvas p-4">
@@ -24,8 +23,12 @@ export function AuthCard({ title, subtitle, quote, children, footer }: AuthCardP
       <div className="relative w-full max-w-md">
         <div className="rounded-2xl border bg-card p-8 shadow-pop sm:p-10">
           <div className="mb-8 flex flex-col items-center text-center">
-            <span className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/[0.07] p-2.5 ring-1 ring-border">
-              <img src="/meem-logo.svg" alt={t('sidebar.brand')} className="h-full w-auto rounded-lg object-contain" />
+            <span className="mb-6 flex w-full max-w-[280px] items-center justify-center rounded-2xl bg-white px-5 py-3 shadow-xs ring-1 ring-border">
+              <img
+                src="/world-centers-logo.png"
+                alt={t('sidebar.brand')}
+                className="h-10 w-auto object-contain sm:h-11"
+              />
             </span>
             {title && (
               <h1 className="text-2xl font-bold tracking-tight text-balance text-foreground">
@@ -35,11 +38,6 @@ export function AuthCard({ title, subtitle, quote, children, footer }: AuthCardP
             {subtitle && (
               <p className="mt-2 max-w-xs text-[0.9375rem] leading-relaxed text-muted-foreground">
                 {subtitle}
-              </p>
-            )}
-            {quote && (
-              <p className="mt-3 text-2xl italic font-normal text-muted-foreground">
-                {quote}
               </p>
             )}
           </div>

@@ -25,7 +25,7 @@ import {
 } from '../lib/invoice-utils';
 import { INVOICE_PERMISSIONS } from '../permissions/invoice.permissions';
 
-const INVOICE_CURRENCIES = ['EGP', 'USD', 'SAR', 'AED', 'EUR'];
+const INVOICE_CURRENCIES = ['SAR', 'USD', 'AED', 'EUR'];
 const INVOICE_SERIES = ['INV', 'CN', 'DN'];
 
 export function InvoicesPage() {
